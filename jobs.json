@@ -22,6 +22,18 @@
     ]
   },
   {
+    "title": "Senior iOS Developer (Swift)",
+    "company": "414 ОБр БпС «Птахи Мадяра»",
+    "url": "https://jobs.dou.ua/companies/414-obbs-ptahi-madyara/vacancies/383211/",
+    "source": "dou",
+    "location": "Unknown",
+    "score": 6,
+    "reasons": [
+      "role: ios",
+      "role: swift"
+    ]
+  },
+  {
     "title": "iOS Engineer (Middle/Strong Middle)",
     "company": "Esper Bionics",
     "url": "https://jobs.dou.ua/companies/esper-bionics/vacancies/382716/",
@@ -41,18 +53,6 @@
     "score": 3,
     "reasons": [
       "role: ios"
-    ]
-  },
-  {
-    "title": "iOS developer (swift)",
-    "company": "Таксі 994",
-    "url": "https://jobs.dou.ua/companies/taksi-994/vacancies/233750/",
-    "source": "dou",
-    "location": "Миколаїв, віддалено",
-    "score": 6,
-    "reasons": [
-      "role: ios",
-      "role: swift"
     ]
   }
 ]
