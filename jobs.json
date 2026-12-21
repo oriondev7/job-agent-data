@@ -22,6 +22,17 @@
     ]
   },
   {
+    "title": "Senior iOS Developer",
+    "company": "Ajax Systems",
+    "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/383347/",
+    "source": "dou",
+    "location": "Львів",
+    "score": 3,
+    "reasons": [
+      "role: ios"
+    ]
+  },
+  {
     "title": "Senior iOS Developer (Swift)",
     "company": "414 ОБр БпС «Птахи Мадяра»",
     "url": "https://jobs.dou.ua/companies/414-obbs-ptahi-madyara/vacancies/383211/",
@@ -31,28 +42,6 @@
     "reasons": [
       "role: ios",
       "role: swift"
-    ]
-  },
-  {
-    "title": "iOS Engineer (Middle/Strong Middle)",
-    "company": "Esper Bionics",
-    "url": "https://jobs.dou.ua/companies/esper-bionics/vacancies/382716/",
-    "source": "dou",
-    "location": "Київ, віддалено",
-    "score": 3,
-    "reasons": [
-      "role: ios"
-    ]
-  },
-  {
-    "title": "Senior iOS Rendering Engineer",
-    "company": "Edvantis",
-    "url": "https://jobs.dou.ua/companies/edvantis/vacancies/382238/",
-    "source": "dou",
-    "location": "віддалено",
-    "score": 3,
-    "reasons": [
-      "role: ios"
     ]
   }
 ]
