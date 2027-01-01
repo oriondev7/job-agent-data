@@ -20,5 +20,27 @@
     "reasons": [
       "role: ios"
     ]
+  },
+  {
+    "title": "iOS Developer",
+    "company": "Inoxoft",
+    "url": "https://jobs.dou.ua/companies/inoxoft/vacancies/383755/",
+    "source": "dou",
+    "location": "за кордоном, віддалено",
+    "score": 3,
+    "reasons": [
+      "role: ios"
+    ]
+  },
+  {
+    "title": "Senior iOS Developer",
+    "company": "Ajax Systems",
+    "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/383347/",
+    "source": "dou",
+    "location": "Львів",
+    "score": 3,
+    "reasons": [
+      "role: ios"
+    ]
   }
 ]
